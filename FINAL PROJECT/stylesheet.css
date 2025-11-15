@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #111;
+  color: #fff;
+  text-align: center;
+}
+
+header {
+  background-color: #000;
+  padding: 15px 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 18px;
+}
+
+nav a:hover {
+  color: #ccc;
+}
+
+.gallery {
+  column-count: 4;          /* number of columns */
+  column-gap: 8px;          /* small gap between columns */
+  padding: 8px;             /* slight padding around gallery */
+}
+
+.gallery img {
+  width: 100%;
+  display: block;
+  break-inside: avoid-column;   /* prevent breaking */
+  -webkit-column-break-inside: avoid;
+  -moz-column-break-inside: avoid;
+  margin-bottom: 8px;           /* small vertical gap */
+  border-radius: 8px;           /* rounded corners */
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.gallery img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .gallery { column-count: 3; }
+}
+@media (max-width: 800px) {
+  .gallery { column-count: 2; }
+}
+@media (max-width: 480px) {
+  .gallery { column-count: 1; }
+}
+
+
+
+
+
+footer {
+  padding: 15px;
+  background-color: #000;
+  color: #aaa;
+  font-size: 14px;
+}
+
+a {
+  color: #ccc;
+}
+
+#pricing {
+  padding: 40px 20px;
+  background-color: #111;
+  color: #fff;
+  text-align: center;
+}
+
+#pricing h2 {
+  margin-bottom: 10px;
+}
+
+.pricing-table {
+  width: 80%;
+  border-collapse: collapse;
+  margin: 20px auto;
+}
+
+.pricing-table th,
+.pricing-table td {
+  border: 1px solid #444;
+  padding: 12px;
+  text-align: left;
+}
+
+.pricing-table th {
+  background-color: #000;
+  color: #ccc;
+}
+
+.pricing-table tr:nth-child(even) {
+  background-color: #1a1a1a;
+}
+
+.pricing-table tr:hover {
+  background-color: #222;
+}
+
+/* Button style */
+.book-btn {
+  background-color: #fff;
+  color: #111;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.book-btn:hover {
+  background-color: #ccc;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 40px;
+  gap: 20px; /* space between items */
+}
